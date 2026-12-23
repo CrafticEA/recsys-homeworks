@@ -7,6 +7,11 @@ uv run --no-project python hw1/download_data.py
 uv run --no-project jupyter lab hw1/HW1_solution.ipynb
 ```
 
-## ДЗ 2
+## ДЗ 2. Diversity, novelty и fairness
 
-## ДЗ 3
+```sh
+uv venv --python 3.12
+uv pip install -r hw2/requirements.txt
+uv run --no-project python hw2/download_data.py
+uv run --no-project jupyter lab hw2/HW2_solution.ipynb
+```
