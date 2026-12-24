@@ -15,3 +15,11 @@ uv pip install -r hw2/requirements.txt
 uv run --no-project python hw2/download_data.py
 uv run --no-project jupyter lab hw2/HW2_solution.ipynb
 ```
+
+## Экзамен. Рекомендации фильмов
+
+```sh
+uv venv --python 3.12
+uv pip install -r exam/requirements.txt
+uv run --no-project jupyter lab exam/Exam_solution.ipynb
+```
