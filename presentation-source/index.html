@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="ru" data-version="v4">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Интерактивная презентация Universal Brain Model на русском. Оригинальные анимации Meta FAIR, данные NeuralBench и разбор преимуществ для RecSys.">
+  <title>Universal Brain Model v4 — интерактивная презентация</title>
+  <link rel="icon" href="assets/icon-32.png">
+  <link rel="stylesheet" href="original.css">
+  <link rel="stylesheet" href="presentation.css">
+  <link rel="stylesheet" href="v3.css">
+  <link rel="stylesheet" href="v4.css">
+</head>
+<body>
+  <a class="skip" href="#slides">К слайдам</a>
+
+  <main id="slides" tabindex="-1">
+    <section data-key="cover" class="slide cover active" data-title="Одна модель для мозга" data-section="Введение" id="slide-1" aria-labelledby="title-1">
+      <div class="cover-copy">
+        <p class="eyebrow"><i class="live-dot"></i> META FAIR, UNIVERSAL BRAIN MODEL</p>
+        <h1 id="title-1"><img class="title-logo" src="assets/logos/universal-brain-model.svg" alt="Universal Brain Model" width="1000" height="687"></h1>
+        <p class="cover-description">Универсальные представления нейросигнала.<br>Поиск контента и перспективы для RecSys.</p>
+        <div class="cover-stats"><div><b>113 000<span>ч</span></b><small>записей мозга</small></div><div><b>5</b><small>типов устройств</small></div><div><b>74</b><small>задачи NeuralBench</small></div></div>
+        <button class="start-button" data-next>Начать презентацию <span>→</span></button>
+      </div>
+      <div class="cover-visual"><div id="hero-stage" class="hero-stage" role="img" aria-label="Оригинальная анимация Meta: облако точек превращается в разные устройства регистрации, затем в единый мозг"></div></div>
+    </section>
+
+    <section data-key="devices" class="slide" data-title="Пять способов увидеть мозг" data-section="Идея" id="slide-2" hidden aria-labelledby="title-2">
+      <div class="slide-heading"><h2 id="title-2">Один мозг.<br class="mobile-break"> Пять способов его измерить.</h2></div>
+      <div class="visual devices-visual"><div class="devices-merge"><div class="devices-block"><figure class="devices" data-devices data-merge data-merge-progress="0" role="img" aria-label="Анимированные модели пяти устройств записи мозга">
+        <div class="dev"><div class="dev-head" data-dev="0"></div><b style="color:#5aa2ff">EEG</b><span>Электрические поля<br>на коже головы</span></div>
+        <div class="dev"><div class="dev-head" data-dev="1"></div><b style="color:#2fd3bb">MEG</b><span>Магнитные поля<br>вокруг головы</span></div>
+        <div class="dev"><div class="dev-head" data-dev="2"></div><b style="color:#a283f2">iEEG</b><span>Электрическая активность<br>внутри мозга</span></div>
+        <div class="dev"><div class="dev-head" data-dev="3"></div><b style="color:#f472b6">fMRI</b><span>Кислород в крови<br>по данным МРТ</span></div>
+        <div class="dev"><div class="dev-head" data-dev="4"></div><b style="color:#fb9a50">fNIRS</b><span>Кислород в крови<br>с помощью света</span></div>
+      </figure><div class="devices-stage"><img class="devices-name" src="assets/logos/universal-brain-model-line.svg" alt="Universal Brain Model" width="1000" height="77"></div></div></div></div>
+      <button id="merge-button" class="merge-toggle" aria-pressed="false" hidden style="display:none">Повторить объединение</button>
+    </section>
+
+    <section data-key="corpus" class="slide" data-title="Масштаб обучающих данных" data-section="Данные" id="slide-3" hidden aria-labelledby="title-3">
+      <div class="slide-heading heading-with-stat"><div><h2 id="title-3">13 лет активности мозга.</h2><p class="lead">113 000 часов записей из 526 исследований.<br>Более 35 000 участников и пять типов устройств.</p></div><div class="large-stat"><b>526</b><span>исследований</span></div></div>
+      <div class="visual"><figure class="fig-card"><div class="fig" data-anim="data" role="group" aria-label="Данные обучения: исследования по пяти типам устройств"></div></figure></div>
+    </section>
+
+    <section data-key="overview" class="slide" data-title="Результаты сравнения" data-section="Обзор" id="slide-4" hidden aria-labelledby="title-4">
+      <div class="slide-heading heading-with-stat"><div><h2 id="title-4">Первая на каждом типе устройств.</h2><p class="lead">60 моделей сравнения в NeuralBench.<br>Лучший общий рейтинг на пяти типах устройств.</p></div><div class="large-stat"><b>5<span>/5</span></b><span>типов устройств</span></div></div>
+      <div class="visual"><figure class="fig-card results-card"><div class="figure-toolbar"><p data-dominance></p><button class="btn small" data-switch="dominance">Показать по кругу</button></div><div class="fig dm" data-anim="dominance" role="img" aria-label="Рейтинги моделей по областям и устройствам"></div></figure></div>
+    </section>
+
+    <section data-key="retrieval-demo" class="slide" data-title="Поиск увиденного" data-section="Задача" id="slide-5" hidden aria-labelledby="title-5">
+      <div class="slide-heading"><h2 id="title-5">Найти увиденное по ответу мозга.</h2><p class="lead">Один стимул, три типа записи, 100 кандидатов.</p></div>
+      <div class="visual retrieval-visual"><figure class="fig-card retrieval-card"><div class="fig" data-anim="retrieval" role="group" aria-label="Интерактивный поиск изображения по активности EEG, MEG и fMRI"></div></figure></div>
+    </section>
+
+    <section data-key="retrieval" class="slide recsys-slide math-slide" data-title="Механизм поиска" data-section="Поиск" id="slide-6" hidden aria-labelledby="title-6">
+      <div class="slide-heading"><h2 id="title-6">Нейросигнал становится поисковым запросом.</h2><p class="lead">Изображения и запрос сопоставляются в пространстве DINOv2.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage v3-stage math-stage" data-rec="math" role="group" aria-label="Поиск по нейросигналу"></div></figure></div>
+      
+    </section>
+
+    <section data-key="encoder" class="slide recsys-slide" data-title="Архитектура энкодера" data-section="Энкодер" id="slide-7" hidden aria-labelledby="title-7">
+      <div class="slide-heading"><h2 id="title-7">Токенизация и архитектура энкодера</h2><p class="lead">Свёрточный токенизатор, позиционные эмбеддинги и Transformer.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage v3-stage" data-rec="encoderDetail" role="group" aria-label="Математика нейротокенов"></div></figure></div>
+    </section>
+
+    <section data-key="decoder" class="slide recsys-slide" data-title="Сигнал и контент" data-section="Предобучение" id="slide-8" hidden aria-labelledby="title-8">
+      <div class="slide-heading"><h2 id="title-8">Предобучение связывает сигнал с контентом.</h2><p class="lead">Модель восстанавливает скрытые патчи и признаки предъявленного изображения.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage v3-stage" data-rec="pretrainDetail" role="group" aria-label="Предобучение модели"></div></figure></div>
+    </section>
+
+    <section data-key="adaptation" class="slide recsys-slide" data-title="Настройка под задачу" data-section="Адаптация" id="slide-9" hidden aria-labelledby="title-9">
+      <div class="slide-heading"><h2 id="title-9">Одна основа, четыре способа адаптации.</h2><p class="lead">Меняются способ чтения токенов и область обучаемых весов.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage v3-stage" data-rec="adaptationDetail" role="group" aria-label="Как адаптируется модель"></div></figure></div>
+    </section>
+
+    <section data-key="image-comparison" class="slide recsys-slide" data-title="Сильнейшие соперники" data-section="Сравнение" id="slide-10" hidden aria-labelledby="title-10">
+      <div class="slide-heading"><h2 id="title-10">Поиск изображений: выше сильнейших соперников.</h2><p class="lead">Лучшие модели двух семейств в NeuralBench, Retrieval AUC.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage" data-rec="retrievalProfiles" role="group" aria-label="Профили качества поиска контента на EEG, MEG и fMRI. UBM, лучший другой foundation-энкодер и лучшая модель без предобучения на image retrieval."></div></figure></div>
+      
+    </section>
+
+    <section data-key="adaptation-curves" class="slide recsys-slide" data-title="Качество адаптации" data-section="Результаты" id="slide-11" hidden aria-labelledby="title-11">
+      <div class="slide-heading"><h2 id="title-11">LoRA и Full fine-tuning</h2><p class="lead">Разрыв Retrieval AUC — 0,0054–0,0067.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage" data-rec="retrievalAdaptation" role="group" aria-label="Raw image-retrieval AUC при linear probe, attentive probe, LoRA и полной настройке. Три панели: EEG, MEG и fMRI, с ориентиром лучшей task-specific модели."></div></figure></div></section>
+
+    <section data-key="content-comparison" class="slide recsys-slide" data-title="Шесть видов контента" data-section="Контент" id="slide-12" hidden aria-labelledby="title-12">
+      <div class="slide-heading"><h2 id="title-12">Изображения, видео, речь, текст и музыка.</h2><p class="lead">Шесть задач, 16 сочетаний с устройствами, Retrieval AUC.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage" data-rec="retrievalAtlas" role="group" aria-label="Шесть видов контента: изображения, видео, речь, слова, предложения и музыка. Все 16 сочетаний с EEG, MEG и fMRI показаны одновременно; сравнение с лучшей моделью под каждую задачу."></div></figure></div>
+      
+    </section>
+
+    <section data-key="conclusions" class="slide recsys-slide final-slide" data-title="Перспектива RecSys" data-section="Выводы" id="slide-13" hidden aria-labelledby="title-13">
+      <div class="slide-heading"><h2 id="title-13">Универсальная основа для нейросигнального поиска.</h2><p class="lead">Измеренные результаты и перспектива носимых интерфейсов для RecSys.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage" data-rec="recSysOutlook" role="group" aria-label="Измеренные преимущества поиска и адаптации UBM; отдельно обозначенный будущий сценарий носимого EEG как контекста для рекомендательной системы."></div></figure></div>
+    </section>
+
+    <section data-key="wearables" class="slide recsys-slide wearables-slide" data-title="Носимый EEG для рекомендаций" data-section="Устройства" id="slide-14" hidden aria-labelledby="title-14">
+      <div class="slide-heading"><h2 id="title-14">Носимый EEG для рекомендаций</h2><p class="lead">Коммерческие устройства и сценарий интеграции UBM.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage" data-rec="wearableRecSys" role="group" aria-label="Коммерческие EEG-устройства и предлагаемый эксперимент с UBM для мультимодальных рекомендаций."></div></figure></div>
+      <div class="appendix-links"><span>ПРИЛОЖЕНИЕ</span><button class="btn small" data-goto="15">74 задачи</button><button class="btn small" data-goto="16">Масштаб</button><button class="btn small" data-goto="17">Карты мозга</button><button class="btn small" data-goto="18">Текст</button><button class="btn small" data-goto="19">Сон</button><button class="btn small" data-goto="20">Приступы</button><button class="btn small" data-goto="21">Малые данные</button><button class="btn small" data-goto="22">Методика</button><button class="btn small" data-goto="23">Источники</button></div>
+    </section>
+
+    <section data-key="tasks" data-appendix="true" class="slide" data-title="74 задачи NeuralBench" data-section="Бенчмарк" id="slide-15" hidden aria-labelledby="title-15">
+      <div class="slide-heading heading-with-stat"><div><h2 id="title-15">Что модель узнала о мозге?</h2><p class="lead">NeuralBench проверяет модель на новых записях: от восприятия изображений<br>и речи до стадий сна и клинических событий.</p></div><div class="large-stat"><b>74</b><span>разные задачи</span></div></div>
+      <div class="visual"><figure class="fig-card"><div class="fig" data-anim="tasks" role="group" aria-label="Интерактивная матрица задач NeuralBench"></div></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="scaling" data-appendix="true" class="slide" data-title="Почему важен масштаб" data-section="Масштаб" id="slide-16" hidden aria-labelledby="title-16">
+      <div class="slide-heading"><h2 id="title-16">Больше модель — точнее предсказание.</h2><p class="lead">От 1,6 до 308 млн параметров: ошибка снижается на каждом типе устройств.<br>Улучшения продолжаются в ходе обучения и связаны с результатами NeuralBench.</p></div>
+      <div class="visual"><figure class="fig-card"><div class="tabs" data-loss-mode role="tablist" aria-label="Масштабирование"><button role="tab" aria-selected="true" data-mode="size" aria-controls="scaling-panel">Размер модели</button><button role="tab" aria-selected="false" tabindex="-1" data-mode="compute" aria-controls="scaling-panel">Вычисления</button><button role="tab" aria-selected="false" tabindex="-1" data-mode="training" aria-controls="scaling-panel">Ход обучения</button></div><div class="fig" data-anim="scaling" id="scaling-panel" role="tabpanel" aria-label="Графики ошибки для пяти устройств"></div><figcaption data-loss-caption></figcaption></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="maps" data-appendix="true" class="slide" data-title="Где и когда работает мозг" data-section="Нейронаука" id="slide-17" hidden aria-labelledby="title-17">
+      <div class="slide-heading"><h2 id="title-17">Где и когда мозг обрабатывает сигнал?</h2><p class="lead">Модель делает полезный сигнал заметнее: в 10 из 12 задач представления модели<br>различают условия лучше исходных записей.</p></div>
+      <div class="visual"><figure class="fig-card maps-card"><div class="fig" data-anim="where-when" role="group" aria-label="Вращаемые трёхмерные карты мозга и графики активности для изображений, речи и движений"></div></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="typing" data-appendix="true" class="slide" data-title="Декодирование печатного текста" data-section="Текст" id="slide-18" hidden aria-labelledby="title-18">
+      <div class="slide-heading heading-with-stat"><div><h2 id="title-18">Что человек печатает?</h2><p class="lead">По одной записи MEG модель восстанавливает нажатия клавиш.<br>Оба декодера используют одну и ту же языковую модель.</p></div><div class="large-stat teal"><b>71<span>%</span></b><span>верно распознанных символов</span></div></div>
+      <div class="visual"><figure class="fig-card"><div class="fig" data-anim="typing" role="group" aria-label="Посимвольное сравнение набранного и декодированного текста"></div></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="sleep" data-appendix="true" class="slide" data-title="Распознавание стадий сна" data-section="Сон" id="slide-19" hidden aria-labelledby="title-19">
+      <div class="slide-heading heading-with-stat"><div><h2 id="title-19">Прочитать целую ночь сна.</h2><p class="lead">Модель определяет стадию сна по EEG каждые 30 секунд.<br>На графике — разметка эксперта и предсказание по той же записи.</p></div><div class="large-stat"><b>79<span>%</span></b><span>сбалансированная точность</span></div></div>
+      <div class="visual"><figure class="fig-card"><div class="fig" data-anim="sleep" role="img" aria-label="Интерактивное сравнение стадий сна по разметке эксперта и модели"></div></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="seizures" data-appendix="true" class="slide" data-title="Обнаружение эпилептических приступов" data-section="Приступы" id="slide-20" hidden aria-labelledby="title-20">
+      <div class="slide-heading heading-with-stat"><div><h2 id="title-20">Заметить начало приступа.</h2><p class="lead">Три минуты реальной EEG: модель выявляет приступ с первых секунд.<br>В этом примере специализированный детектор DANCE не подаёт сигнал.</p></div><div class="large-stat"><b>82<span>%</span></b><span>выявленных приступов</span></div></div>
+      <div class="visual"><figure class="fig-card"><div class="fig" data-anim="seizure" role="img" aria-label="Анимация обнаружения эпилептического приступа на реальной EEG"></div></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="lite" data-appendix="true" class="slide recsys-slide" data-title="Малые данные" data-section="Малые данные" id="slide-21" hidden aria-labelledby="title-21">
+      <div class="slide-heading"><h2 id="title-21">1% данных: 16,17 у UBM, 10,36 у CNN.</h2><p class="lead">UBM, SimpleConvTimeAgg, Handcrafted. Восемь EEG-задач, пять seed.</p></div>
+      <div class="visual"><figure class="fig-card bench-card"><div class="bench-stage" data-rec="capability" role="group" aria-label="Кривые малого объёма данных и числа каналов: UBM против SimpleConvTimeAgg и Handcrafted в NeuralBench EEG Lite."></div></figure></div>
+      
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="methodology" data-appendix="true" class="slide" data-title="Классические модели: состав сравнения" data-section="Методика" id="slide-22" hidden aria-labelledby="title-22">
+      <div class="slide-heading"><h2 id="title-22">Кого и на каких данных сравнили.</h2><p class="lead">Classic в NeuralBench — task-specific модели для нейрозаписей.</p></div>
+      <div class="visual"><figure class="fig-card method-card"><table><thead><tr><th>Модель</th><th>Подход</th><th>Image retrieval AUC</th></tr></thead><tbody><tr><td>EEGNet</td><td>Компактная CNN, обучение с нуля</td><td>EEG 0,6565, MEG 0,6410</td></tr><tr><td>SimpleConvTimeAgg</td><td>CNN, обучение с нуля</td><td>EEG 0,6967, MEG 0,6672</td></tr><tr><td>FmriLinear / FmriMlp</td><td>Линейная модель / MLP</td><td>fMRI 0,7442 / 0,7873</td></tr><tr><td>MS-SiT</td><td>Transformer, обучение с нуля</td><td>fMRI 0,8469</td></tr><tr><td>Handcrafted</td><td>Заданные признаки + линейный baseline</td><td>EEG 0,5518, MEG 0,5111</td></tr><tr><td>UBM</td><td>Предобученный Transformer + адаптация</td><td>EEG 0,7552, MEG 0,7296, fMRI 0,8671</td></tr></tbody></table></figure></div>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+
+    <section data-key="sources" data-appendix="true" class="slide source-slide" data-title="Источники и протокол" data-section="Источники" id="slide-23" hidden aria-labelledby="title-23">
+      <div class="slide-heading"><h2 id="title-23">Статья, код и воспроизводимый бенчмарк.</h2></div>
+      <div class="source-grid"><a href="https://aidemos.atmeta.com/universal-brain/blog/" target="_blank" rel="noopener"><span>МОДЕЛЬ И ЭКСПЕРИМЕНТЫ</span><h3>Universal Brain Model ↗</h3><p>Статья, обучение и интерактивные демонстрации.</p></a><a href="https://facebookresearch.github.io/neuroai/stable/neuralbench/#at=blog" target="_blank" rel="noopener"><span>СРАВНЕНИЯ И ПРОТОКОЛ</span><h3>NeuralBench ↗</h3><p>Публичный срез 08.12.2026. Image retrieval, адаптации, EEG Lite.</p></a></div>
+      <p class="source-note">Полные таблицы и формулы включены в PDF-разбор. Исходные данные и код извлечения сохранены в проекте.</p>
+    <button class="appendix-back" data-goto="14">← К выводам</button>
+    </section>
+  </main>
+
+  <footer class="deck-footer"><div class="footer-meta"><span class="footer-topic" id="section-label">Введение</span><a href="https://aidemos.atmeta.com/universal-brain/blog/" target="_blank" rel="noopener">Источники ↗</a></div><div id="slide-progress" class="slide-progress" role="navigation" aria-label="Перейти к слайду"></div>    <div class="toolbar"><button id="replay-button" class="icon-button" title="Повторить анимацию (R)" aria-label="Повторить анимацию">↻</button>
+      <button id="overview-button" class="icon-button" title="Все слайды (O)" aria-label="Все слайды"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1"/><rect x="14" y="4" width="6" height="6" rx="1"/><rect x="4" y="14" width="6" height="6" rx="1"/><rect x="14" y="14" width="6" height="6" rx="1"/></svg></button>
+      <button id="presenter-button" class="icon-button" title="Окно докладчика (P)" aria-label="Открыть окно докладчика"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21l4-4 4 4M8 8h8M8 12h5"/></svg></button>
+      <button id="fullscreen-button" class="icon-button" title="На весь экран (F)" aria-label="На весь экран"><svg viewBox="0 0 24 24"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m8 0h5v-5"/></svg></button>
+      <button id="help-button" class="icon-button help-icon" title="Управление (?)" aria-label="Управление презентацией">?</button>
+    </div><div class="navigation"><button id="previous-button" class="nav-arrow" aria-label="Предыдущий слайд" title="Предыдущий слайд (←)">←</button><span class="slide-count"><b id="current-slide">01</b><span>/</span><span id="total-slides">13</span></span><button id="next-button" class="nav-arrow" aria-label="Следующий слайд" title="Следующий слайд (→)">→</button></div></footer>
+  <div id="live-announcement" class="sr-only" aria-live="polite"></div>
+  <dialog id="overview-dialog" class="overlay-dialog"><div class="dialog-header"><div><p class="eyebrow">НАВИГАЦИЯ</p><h2>Все слайды</h2></div><button class="close-button" data-close aria-label="Закрыть">×</button></div><div class="overview-grid" id="overview-grid"></div></dialog>
+  <dialog id="help-dialog" class="overlay-dialog help-dialog"><div class="dialog-header"><h2>Управление</h2><button class="close-button" data-close aria-label="Закрыть">×</button></div><dl class="shortcuts"><div><dt><kbd>←</kbd> <kbd>→</kbd> / <kbd>Пробел</kbd></dt><dd>Переключать слайды</dd></div><div><dt><kbd>F</kbd></dt><dd>Полноэкранный режим</dd></div><div><dt><kbd>O</kbd></dt><dd>Обзор всех слайдов</dd></div><div><dt><kbd>P</kbd></dt><dd>Окно докладчика с заметками и таймером</dd></div><div><dt><kbd>R</kbd></dt><dd>Повторить анимацию на слайде</dd></div><div><dt><kbd>Home</kbd> / <kbd>End</kbd></dt><dd>Первый / последний слайд</dd></div></dl><p>Анимации и демонстрации запускаются автоматически, а при возврате на слайд начинаются заново. Ваша задача — переключать слайды. Внизу есть кнопка повтора анимаций; клавиша R делает то же самое.</p><p>Для выступления вынесите окно докладчика на свой экран, а презентацию откройте на проекторе.</p></dialog>
+  <div id="toast" class="toast" role="status"></div>
+  <noscript><div class="noscript">Для интерактивной презентации включите JavaScript в браузере.</div></noscript>
+  <script src="vendor/plotly-3.0.1.min.js"></script>
+  <script src="js/recsys-data.js"></script>
+  <script src="js/pipeline.js"></script>
+  <script src="js/mechanisms-v4.js"></script>
+  <script src="js/benchmark-v2.js"></script>
+  <script src="js/benchmark-v4.js"></script>
+  <script src="js/wearables-v4.js"></script>
+  <script src="js/recsys.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/presentation.js"></script>
+  <script src="js/data.js"></script>
+  <script src="assets/hero_constellation/formations_0.js"></script>
+  <script src="assets/hero_constellation/formations_1.js"></script>
+  <script src="assets/hero_constellation/formations_2.js"></script>
+  <script src="assets/hero_constellation/formations_3.js"></script>
+  <script src="assets/brain3d/mesh.js"></script>
+  <script src="assets/brain3d/maps.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/brain3d.js"></script>
+  <script src="js/localize.js"></script>
+  <script src="js/figures.js"></script>
+</body>
+</html>

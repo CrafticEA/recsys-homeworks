@@ -1,0 +1,8 @@
+dist/
+qa/
+versions/
+node_modules/
+__pycache__/
+*.pyc
+*.pdf
+*.zip

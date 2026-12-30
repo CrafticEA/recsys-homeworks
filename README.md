@@ -23,3 +23,14 @@ uv venv --python 3.12
 uv pip install -r exam/requirements.txt
 uv run --no-project jupyter lab exam/Exam_solution.ipynb
 ```
+
+## Презентация Universal Brain Model
+
+```sh
+cd presentation-source
+npm start
+```
+
+```sh
+uv run --no-project python scripts/bundle.py
+```
